@@ -92,7 +92,7 @@ subdir('libraries')
 nitrowifi_dep = declare_dependency(
     compile_args: nitrowifi_args,
     include_directories: nitrowifi_includes,
-    link_with: nitrowifi_libs + nitrowifi_prebuilt
+    link_with: nitrowifi_libs
 )
 
 meson.override_dependency('NitroWiFi', nitrowifi_dep)

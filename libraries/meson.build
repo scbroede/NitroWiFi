@@ -1,5 +1,4 @@
 nitrowifi_libs = []
-nitrowifi_prebuilt = []
 
 subdir('cps')
 subdir('soc')
